@@ -30,8 +30,7 @@ def create_access_token(user_id: int) -> str:
 
     token = jwt.encode(payload, JWT_SECRET, algorithm=ALGORITHM)
 
-    # PyJWT در نسخه‌های جدید str برمی‌گردونه
-    # ولی برای اطمینان:
+
     if isinstance(token, bytes):
         token = token.decode("utf-8")
 
