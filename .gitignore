@@ -1,0 +1,79 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+pip-wheel-metadata/
+
+# =========================
+# Virtual Environment
+# =========================
+.venv/
+env/
+venv/
+ENV/
+
+# =========================
+# Django
+# =========================
+*.log
+*.pot
+*.pyc
+*.sqlite3
+db.sqlite3
+media/
+staticfiles/
+*.mo
+*.pot
+__pycache__/
+local_settings.py
+settings.py
+
+# =========================
+# Environment variables
+# =========================
+.env
+.env.*
+
+# =========================
+# VS Code
+# =========================
+.vscode/
+*.code-workspace
+
+# =========================
+# PyCharm
+# =========================
+.idea/
+*.iml
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# Celery / Beat
+# =========================
+celerybeat-schedule
+celerybeat.pid
+
+# =========================
+# Docker
+# =========================
+*.dockerignore
+docker-compose.override.yml
+
+# =========================
+# Migrations (Optional, if you want to track them you can remove these lines)
+# =========================
+*/migrations/*.pyc
+*/migrations/__pycache__/
